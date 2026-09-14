@@ -1,0 +1,1 @@
+- [Ver documento de Testing INMOSMART MOBILE](https://docs.google.com/document/d/1JqNw2M8WXZp_TRMwBpmO5R-WcWG00jZ0qmMqtPtcyhM/edit?usp=sharing)
