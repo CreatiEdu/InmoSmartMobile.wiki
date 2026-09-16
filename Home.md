@@ -45,13 +45,16 @@ El sistema permitirá a los usuarios acceder desde dispositivos móviles a funci
 ### Documentación INMOSMART MOBILE
 
 
-* [[Ver documento del proyecto IEEE830 INMOSMART MOBILE](https://docs.google.com/document/d/1yqJ4ZIxngJ9KNIJpL2IMy2X4uFY24H80/edit?usp=drivesdk&ouid=116678967344688368078&rtpof=true&sd=true)](https://docs.google.com/document/d/1yqJ4ZIxngJ9KNIJpL2IMy2X4uFY24H80/edit?usp=drivesdk&ouid=116678967344688368078&rtpof=true&sd=true)
+### Documentación INMOSMART MOBILE
+
+- [Ver documento del proyecto IEEE830 INMOSMART MOBILE](https://docs.google.com/document/d/1yqJ4ZIxngJ9KNIJpL2IMy2X4uFY24H80/edit?usp=drivesdk&ouid=116678967344688368078&rtpof=true&sd=true)
 
 ### Documentación INMOSMART WEB
 
-* [[Ver documento del proyecto Web INMOSMART](https://docs.google.com/document/d/1aByeXlA4ZS9ekq4XbwIfjgzbygkz76kRjfClZaYSlRA/edit?usp=sharing)](https://docs.google.com/document/d/1aByeXlA4ZS9ekq4XbwIfjgzbygkz76kRjfClZaYSlRA/edit?usp=sharing)
+- [Ver documento del proyecto Web INMOSMART](https://docs.google.com/document/d/1aByeXlA4ZS9ekq4XbwIfjgzbygkz76kRjfClZaYSlRA/edit?usp=sharing)
 
-* [[Ver documento ABP del proyecto Web INMOSMART](https://docs.google.com/document/d/1i4-dGd3b_PvZynn5b3T-Fw4qmO_gc-XG/edit?usp=sharing&ouid=116678967344688368078&rtpof=true&sd=true)](https://docs.google.com/document/d/1i4-dGd3b_PvZynn5b3T-Fw4qmO_gc-XG/edit?usp=sharing&ouid=116678967344688368078&rtpof=true&sd=true)
+- [Ver documento ABP del proyecto Web INMOSMART](https://docs.google.com/document/d/1i4-dGd3b_PvZynn5b3T-Fw4qmO_gc-XG/edit?usp=sharing&ouid=116678967344688368078&rtpof=true&sd=true)
+
 
 
 
