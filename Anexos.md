@@ -1,1 +1,1 @@
-https://drive.google.com/file/d/1yqijsZDnKh_P5aKR3Paukcp-UWD6g9J8/view?usp=drive_link
+Video sobre la navegabilidad basica de las activities: https://drive.google.com/file/d/1yqijsZDnKh_P5aKR3Paukcp-UWD6g9J8/view?usp=drive_link
