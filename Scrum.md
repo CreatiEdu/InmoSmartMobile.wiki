@@ -86,3 +86,75 @@ Como resultado del sprint, el equipo consiguió establecer una base funcional y 
 **Conclusiones:**
 
 
+# Sprint 2
+
+
+
+## **Planning**
+
+**Historias de Usuario:**
+
+
+
+### **Reunión 1 — 0**
+
+**Participantes:** Todo el equipo
+
+**Objetivos:**
+
+
+---
+
+### **Reunión 2 — **
+
+**Participantes:** Todo el equipo
+
+**Objetivos:**
+
+
+
+
+---
+
+### **Reunión 3 — **
+
+**Participantes:** Todo el equipo
+
+**Objetivos:**
+
+
+
+
+## **Daily Scrum**
+
+
+| Fecha       | Integrante | Acción realizada | Observaciones |
+|------------|------------|-----------------|---------------|
+| 04/09/2026 |Rodriguez Matias| Despliegue del servidor encargado de hostear la base de datos, el servicio de Backend y Frontend| ninguna |
+| 28/09/2026 |Fernandez Rubio Dolores|modificacion para activity de contacto para eliminar exported=true innecesarios| ninguna |
+| 29/09/2025 |Fernandez R Dolores|Se agrega activities de visualizacion de perfil y edicion de perfil| Se presentaron inconvenientes durante la actualización de la rama dev |
+| 30/09/2026 |Fernandez R Dolores|Agregado de iconos para mostrar y ocultar la contraseña en el inicio de sesión| ninguna|
+
+
+
+
+## **Sprint Review**
+
+
+
+
+
+
+## **Sprint Retrospective**
+
+**Fecha:**
+
+**Participantes:**
+
+**Conclusiones:**
+
+
+
+
+
+
