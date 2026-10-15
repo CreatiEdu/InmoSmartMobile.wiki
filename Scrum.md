@@ -212,9 +212,9 @@ El trabajo demuestra una buena integración entre diseño, estructura, funcional
 Se realizó la revisión de los avances concretados hasta el momento, evaluando el grado de cumplimiento de los objetivos planteados y analizando las tareas que quedaron pendientes o inconclusas.
 
 ### Conclusiones y Pendientes
-* **Refinamiento técnico y visual:** Queda pendiente para el próximo sprint ajustar y pulir funcionalidades.
-* **Calidad y Seguridad:** Se acordó complementar e intensificar las pruebas de *Testing* y la aplicación de medidas de *Ciberseguridad*.
-* **Se definieron y detallaron las tareas prioritarias a abordar durante el siguiente sprint.
+* Refinamiento técnico y visual:** Queda pendiente para el próximo sprint ajustar y pulir funcionalidades.
+* Calidad y Seguridad:** Se acordó complementar e intensificar las pruebas de *Testing* y la aplicación de medidas de *Ciberseguridad*.
+* Se definieron y detallaron las tareas prioritarias a abordar durante el siguiente sprint.
 
 
 ## **Sprint Retrospective**
