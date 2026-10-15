@@ -7,6 +7,7 @@ Durante el Sprint 1 se trabajará sobre las funcionalidades iniciales de la apli
 **Historias de Usuario:**
 
 - **HU1 — Registro e Inicio de Sesión**
+- **HU2 — Registro de nuevos usuarios**
 - **HU3 — Visualización del Catálogo de Inmuebles**
 - **HU4 — Panel de Bienvenida**
 - **HU12 — Formulario de Contacto**
@@ -114,6 +115,7 @@ El trabajo demuestra una buena integración entre diseño, estructura, funcional
 - **HU5 – Búsqueda de Inmuebles con Filtros Combinados**
 - **HU6 – Detalle Completo de una Propiedad**
 - **HU7 – Ubicación Geográfica de la Propiedad** 
+- **HU10 – Modificación de Datos del Perfil** 
 
 ### Reunión 1 — 23/09/2026
 * **Participantes:** Todo el equipo.
@@ -223,7 +225,17 @@ Se realizó la revisión de los avances concretados hasta el momento, evaluando 
 
 **Conclusiones:**
 
+# Sprint 3
 
+
+
+## **Planning**
+
+**Historias de Usuario:**
+- **HU7 – Ubicación Geográfica de la Propiedad (refinamiento)**
+- **HU8 – Postulación a un Inmueble**
+- **HU9 – Seguimiento de Postulaciones**
+- **HU11 – Cambio de Contraseña de Cuenta** 
 
 
 
