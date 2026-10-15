@@ -46,6 +46,15 @@ Durante el Sprint 1 se trabajará sobre las funcionalidades iniciales de la apli
 - Resolver las dificultades presentes.
 - Realizar una nueva distribución de tareas según las necesidades del proyecto.
 
+### **Reunión 4 — 19/09/2026**
+
+**Participantes:** Todo el equipo
+
+**Objetivos:**
+- Revisar la documentación y participación del equipo para proyecto integrador II.
+- Distribución de las tareas para complementar las revisiones faltantes. 
+-Realizar el cierre y valoración del Sprint 1 para proyecto integrador.
+
 
 ## **Daily Scrum**
 
@@ -79,11 +88,19 @@ Como resultado del sprint, el equipo consiguió establecer una base funcional y 
 
 ## **Sprint Retrospective**
 
-**Fecha:**
+**Fecha:**02/10/2026
 
-**Participantes:**
+**Participantes:**Todo el equipo
 
 **Conclusiones:**
+-Se realizó la lectura y reflexión sobre las observaciones brindadas por los docentes, acordando efectuar las modificaciones correspondientes durante el próximo sprint.
+
+**Aplicaciones para Movil**: El proyecto presenta un muy buen nivel de desarrollo. Se destaca la calidad del Splash, la estructura y desarrollo del código Java y XML, la navegación entre Activities y la correcta implementación de Login, Registro y Contacto.
+El trabajo demuestra una buena integración entre diseño, estructura, funcionalidad y navegación.
+
+**CiberSeguridad**: https://docs.google.com/document/d/19jPXp2c178OxDNEBq9XrwBtJnqbMtNxL/edit
+
+**Testing**: https://docs.google.com/document/d/19jPXp2c178OxDNEBq9XrwBtJnqbMtNxL/edit
 
 
 # Sprint 2
@@ -93,9 +110,10 @@ Como resultado del sprint, el equipo consiguió establecer una base funcional y 
 ## **Planning**
 
 **Historias de Usuario:**
-
-
-
+- **HU3 – Visualización del Catálogo de Inmuebles**
+- **HU5 – Búsqueda de Inmuebles con Filtros Combinados**
+- **HU6 – Detalle Completo de una Propiedad**
+- **HU7 – Ubicación Geográfica de la Propiedad** 
 
 ### Reunión 1 — 23/09/2026
 * **Participantes:** Todo el equipo.
@@ -153,27 +171,53 @@ Como resultado del sprint, el equipo consiguió establecer una base funcional y 
 
 ## **Daily Scrum**
 
-
-| Fecha       | Integrante | Acción realizada | Observaciones |
-|------------|------------|-----------------|---------------|
-| 04/09/2026 |Rodriguez Matias| Despliegue del servidor encargado de hostear la base de datos, el servicio de Backend y Frontend| ninguna |
-| 28/09/2026 |Fernandez Rubio Dolores|modificacion para activity de contacto para eliminar exported=true innecesarios| ninguna |
-| 29/09/2025 |Fernandez R Dolores|Se agrega activities de visualizacion de perfil y edicion de perfil| Se presentaron inconvenientes durante la actualización de la rama dev |
-| 30/09/2026 |Fernandez R Dolores|Agregado de iconos para mostrar y ocultar la contraseña en el inicio de sesión| ninguna|
-
+| Fecha | Integrante | Acción realizada | Observaciones |
+| :--- | :--- | :--- | :--- |
+| **26/09/2026** | Gariglio Alejandro | • Implementó carrusel de imágenes en la pantalla principal.<br>• Corrigió la altura de `item_slider` para `ViewPager2`.<br>• Integró mapa, botón "Cómo llegar" y `ProgressBar` en la vista de Contacto. | Ninguna. |
+| **28/09/2026** | Fernández Rubio Dolores | Modificación en `Activity` de contacto para eliminar `exported=true` innecesarios. | Ninguna. |
+| **28/09/2026** | Fernández Rubio Franco Simón | Implementación de la funcionalidad: Búsqueda de Inmuebles con Filtros Combinados. | Ninguna. |
+| **29/09/2026** | Fernández Rubio Dolores | Se agregaron las `Activities` de visualización de perfil y edición de perfil. | Se presentaron inconvenientes durante la actualización de la rama `dev`. |
+| **29/09/2026** | Astrada Matías | Se implementó la validación de datos y el flujo de inicio de sesión. | Ninguna. |
+| **29/09/2026** | Astrada Matías | Se integró el inicio de sesión (`login`) y se vincularon las pantallas en la barra de navegación. | Ninguna. |
+| **29/09/2026** | Gariglio Alejandro | Implementó el `SliderAdapter` con los recursos de imágenes y el diseño correspondiente. | Ninguna. |
+| **29/09/2026** | Farías Michael | Agregó la `activity_quienes_somos` con navegación desde `MainActivity`. | Ninguna. |
+| **29/09/2026** | Fernández Rubio Franco Simón | Creó la `Activity` de propiedades. | Ninguna. |
+| **29/09/2026** | Astrada Matías | Arregló error en `AndroidManifest.xml`. | Ninguna. |
+| **29/09/2026** | Rodríguez Matías | Realizó la integración de la pantalla/flujo de registro de usuario. | Ninguna. |
+| **29/09/2026** | Rodríguez Matías | Corrección (`fix`) para las `Activities` "Quiénes Somos" y "Búsqueda de propiedades". | Ninguna. |
+| **29/09/2026** | Gariglio Alejandro | Agregó mapa, botón "Cómo llegar" y `ProgressBar` en la vista de contacto. | Ninguna. |
+| **30/09/2026** | Fernández Rubio Dolores | Agregado de íconos para mostrar y ocultar la contraseña en el inicio de sesión. | Ninguna. |
+| **30/09/2026** | Fernández Rubio Dolores | Implementación del componente de perfil. | Ninguna. |
+| **30/09/2026** | Rodríguez Matías | Corrección (`fix`): integración de `Activity` de perfil. | Ninguna. |
+| **30/09/2026** | Astrada Matías | Se agregó el registro de usuarios funcional. | Ninguna. |
+| **08/10/2026** | Farías Michael | Base de `FavoritosActivity` con lista de prueba. | Ninguna. |
+| **08/10/2026** | Gariglio Alejandro | Conexión de la app al *backend* alojado en PythonAnywhere. | Ninguna. |
+| **11/10/2026** | Fernández Rubio Dolores | Actualización: conecta perfil y edición de perfil con el *backend*. | Ninguna. |
+| **11/10/2026** | Rodríguez Matías | Corrección (`fix`): llamada de envío de formulario de contacto. | Ninguna. |
+| **11/10/2026** | Fernández Rubio Franco Simón | Conexión con la sección de Favoritos. | Ninguna. |
+| **11/10/2026** | Fernández Rubio Franco Simón | Realización del filtro de propiedades y conexión con la API. | Ninguna. |
+| **11/10/2026** | Rodríguez Matías | Implementación de la llamada para el envío de contacto. | Ninguna. |
+| **11/10/2026** | Fernández Rubio Franco Simón | Actualización: detalles y conexión de la API de propiedades. | Ninguna. |
+| **14/10/2026** | Astrada Matías | Implementación de la `Activity` de turnos. | Ninguna. |
 
 
 
 ## **Sprint Review**
 
+**Fecha:**14/10/2026
 
+### Resumen del Evento
+Se realizó la revisión de los avances concretados hasta el momento, evaluando el grado de cumplimiento de los objetivos planteados y analizando las tareas que quedaron pendientes o inconclusas.
 
-
+### Conclusiones y Pendientes
+* **Refinamiento técnico y visual:** Queda pendiente para el próximo sprint ajustar y pulir funcionalidades.
+* **Calidad y Seguridad:** Se acordó complementar e intensificar las pruebas de *Testing* y la aplicación de medidas de *Ciberseguridad*.
+* **Se definieron y detallaron las tareas prioritarias a abordar durante el siguiente sprint.
 
 
 ## **Sprint Retrospective**
 
-**Fecha:**
+**Fecha: 14/10/2026**
 
 **Participantes:**
 
