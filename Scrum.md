@@ -96,33 +96,59 @@ Como resultado del sprint, el equipo consiguió establecer una base funcional y 
 
 
 
-### **Reunión 1 — 0**
 
-**Participantes:** Todo el equipo
-
-**Objetivos:**
-
-
----
-
-### **Reunión 2 — **
-
-**Participantes:** Todo el equipo
-
-**Objetivos:**
-
-
-
+### Reunión 1 — 23/09/2026
+* **Participantes:** Todo el equipo.
+* **Objetivos:**
+  * Dar inicio formal al Sprint 2.
+  * Realizar la distribución inicial de tareas.
+  * Revisar los requerimientos del Sprint 2 según los lineamientos del ABP.
 
 ---
 
-### **Reunión 3 — **
+### Reunión 2 — 24/09/2026
+* **Participantes:** Todo el equipo.
+* **Objetivos:**
+  * Aclarar dudas sobre el alcance y la ejecución de las tareas asignadas.
+  * Distribuir las *issues* en la plataforma y crear el *Milestone* del Sprint 2.
+  * Definir y asignar el rol de Scrum Master (asignado a Alejandro Gariglio).
+  * Dar inicio al desarrollo de las tareas del sprint.
 
-**Participantes:** Todo el equipo
+---
 
-**Objetivos:**
+### Reunión 3 — 28/09/2026
+* **Participantes:** Todo el equipo.
+* **Objetivos:**
+  * Revisar las observaciones y sugerencias del profesor Alejandro de Proyecto Integrador II.
+  * Planificar y ejecutar las correcciones requeridas.
+  * Identificar y resolver impedimentos o dificultades técnicas.
+  * Reasignar tareas según las nuevas prioridades del proyecto.
 
+---
 
+### Reunión 4 — 29/09/2026
+* **Participantes:** Alejandro Gariglio, Matías Rodríguez, Matías Astrada y Fernandez Rubio Dolores.
+* **Objetivos:**
+  * Sincronizar avances y revisar el estado general del desarrollo.
+  * Resolver conflictos e inconvenientes al actualizar e integrar la rama `dev`.
+
+---
+
+### Reunión 5 — 05/10/2026
+* **Participantes:** Todo el equipo.
+* **Objetivos:**
+  * Poner en común los avances realizados hasta la fecha.
+  * Revisar entregables y realizar las correcciones pertinentes.
+  * Dar resolución a bloqueos y dificultades del equipo.
+
+---
+
+## Reunión 6 — 14/10/2026
+* **Participantes:** Todo el equipo.
+* **Objetivos:**
+  * Revisar los últimos avances del desarrollo.
+  * Auditar y consolidar la documentación y los registros del Sprint 2.
+  * Acordar las tareas pendientes y planificar la transición hacia el próximo sprint.
 
 
 ## **Daily Scrum**
