@@ -42,8 +42,8 @@ El sistema permitirá a los usuarios acceder desde dispositivos móviles a funci
 - [[Scrum]]
 
 
-### Documentación INMOSMART MOBILE
-
+### Video Demostracion INMOSMART MOBILE
+- [Video de Demostracion]https://drive.google.com/file/d/1aH7BIqx-iA0W_3tKx1LK6m-mKJe5w6EP/view?usp=drive_link
 
 ### Documentación INMOSMART MOBILE
 
